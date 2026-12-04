@@ -1,4 +1,4 @@
-# ChatKart – Click to Chat Button & Cart Checkout for WooCommerce
+# [ChatKart – Click to Chat Button & Cart Checkout for WooCommerce](https://hedows.com/wordpress/chatkart-plugin/)
 **Contributors:**  hedows </br>
 **Tags:**  whatsapp, woocommerce, click to chat, chat button, order </br>
 **Requires at least:**  5.8 </br>
@@ -61,7 +61,7 @@ If you need more, **ChatKart Pro** is a separate paid plugin from the same autho
 * Google Ads conversions, campaign source (UTM) in messages, webhooks for Zapier, Make and n8n
 * WhatsApp Cloud API automation: order messages, abandoned cart recovery, back-in-stock alerts and review requests
 
-Learn more at [hedows.com/chatkart](https://hedows.com/chatkart).
+Learn more at [hedows.com/wordpress/chatkart-plugin/](https://hedows.com/wordpress/chatkart-plugin/).
 
 ## External services
 
